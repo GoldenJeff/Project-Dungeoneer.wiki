@@ -5,7 +5,7 @@
 
 
 ***
-### Pages:
+## Pages:
 
 [Character Creation](https://github.com/GoldenJeff/Project-Dungeoneer/wiki/Character-Creation)
 
