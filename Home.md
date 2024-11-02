@@ -7,6 +7,6 @@
 ***
 ## Pages:
 
-[Character Creation](https://github.com/GoldenJeff/Project-Dungeoneer/wiki/Character-Creation)
+### [Character Creation](https://github.com/GoldenJeff/Project-Dungeoneer/wiki/Character-Creation)
 
-[Equipment](https://github.com/GoldenJeff/Project-Dungeoneer/wiki/Equipment)
+### [Equipment](https://github.com/GoldenJeff/Project-Dungeoneer/wiki/Equipment)
