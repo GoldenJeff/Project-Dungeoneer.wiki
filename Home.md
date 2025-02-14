@@ -1,6 +1,4 @@
-## Welcome to the Project-Dungeoneer wiki!
-
-
+## Welcome to the Project Dungeoneer wiki!
 
 
 
